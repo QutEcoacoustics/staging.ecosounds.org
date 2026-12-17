@@ -1,0 +1,10 @@
+# Add instance-specific settings here.
+baseURL: "https://docs.staging.ecosounds.org/"
+title: "Staging user documentation"
+theme: "user_documentation"
+params:
+  primary_color: "#912f00"
+  api_domain: "https://api.staging.ecosounds.org"
+  client_domain: "https://staging.ecosounds.org"
+  brand_article: ""
+  brand_name: "Staging"
